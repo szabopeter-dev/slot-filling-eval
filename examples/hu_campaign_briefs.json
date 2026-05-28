@@ -1,0 +1,312 @@
+[
+  {
+    "prompt": "4 Veszprémben, 3 Békéscsabán és 20 a XIII. kerületben szeretnék, összesen 27 plakát.",
+    "expected": {
+      "total_count": 27,
+      "locations": {
+        "Veszprém": 4,
+        "Békéscsaba": 3,
+        "XIII. kerület": 20
+      }
+    }
+  },
+  {
+    "prompt": "Kérek 10 hirdetési felületet Debrecenben.",
+    "expected": {
+      "total_count": 10,
+      "locations": {
+        "Debrecen": 10
+      }
+    }
+  },
+  {
+    "prompt": "Kérek 21 plakátot: 15 a II. kerületben, 6 Békéscsabán.",
+    "expected": {
+      "total_count": 21,
+      "locations": {
+        "II. kerület": 15,
+        "Békéscsaba": 6
+      }
+    }
+  },
+  {
+    "prompt": "24 plakátos kampányt tervezek: 8 Veszprémben, 3 Debrecenben, 3 Békéscsabán, 10 a III. kerületben.",
+    "expected": {
+      "total_count": 24,
+      "locations": {
+        "Veszprém": 8,
+        "Debrecen": 3,
+        "Békéscsaba": 3,
+        "III. kerület": 10
+      }
+    }
+  },
+  {
+    "prompt": "35 plakát kell, 20 Egerben, 5 a X. kerületben, maradék Székesfehérváron.",
+    "expected": {
+      "total_count": 35,
+      "locations": {
+        "Eger": 20,
+        "X. kerület": 5,
+        "Székesfehérvár": "remaining"
+      }
+    }
+  },
+  {
+    "prompt": "Kérek 8 plakátot: 5 a X. kerületben, 3 a XI. kerületben.",
+    "expected": {
+      "total_count": 8,
+      "locations": {
+        "X. kerület": 5,
+        "XI. kerület": 3
+      }
+    }
+  },
+  {
+    "prompt": "15 plakát kell, 5 Székesfehérváron, a többi a II. kerületben.",
+    "expected": {
+      "total_count": 15,
+      "locations": {
+        "Székesfehérvár": 5,
+        "II. kerület": "remaining"
+      }
+    }
+  },
+  {
+    "prompt": "16 plakátos kampányt tervezek: 8 a X. kerületben, 8 Debrecenben.",
+    "expected": {
+      "total_count": 16,
+      "locations": {
+        "X. kerület": 8,
+        "Debrecen": 8
+      }
+    }
+  },
+  {
+    "prompt": "24 plakátos kampányt tervezek: 5 Nyíregyházán, 4 Veszprémben, 15 a X. kerületben.",
+    "expected": {
+      "total_count": 24,
+      "locations": {
+        "Nyíregyháza": 5,
+        "Veszprém": 4,
+        "X. kerület": 15
+      }
+    }
+  },
+  {
+    "prompt": "2 plakátos kampány családok célcsoportnak, sportruházat reklámhoz: 2 a XIV. kerületben.",
+    "expected": {
+      "total_count": 2,
+      "locations": {
+        "XIV. kerület": 2
+      },
+      "target_audience": "családok",
+      "campaign_theme": "sportruházat"
+    }
+  },
+  {
+    "prompt": "50 táblát kellene Szombathelyen.",
+    "expected": {
+      "total_count": 50,
+      "locations": {
+        "Szombathely": 50
+      }
+    }
+  },
+  {
+    "prompt": "5 a XIII. kerületben, 20 Debrecenben, 20 Kecskeméten és 6 a IX. kerületben szeretnék, összesen 51 plakát.",
+    "expected": {
+      "total_count": 51,
+      "locations": {
+        "XIII. kerület": 5,
+        "Debrecen": 20,
+        "Kecskemét": 20,
+        "IX. kerület": 6
+      }
+    }
+  },
+  {
+    "prompt": "18 plakátot kell: 15 Kecskeméten és 3 Veszprémben.",
+    "expected": {
+      "total_count": 18,
+      "locations": {
+        "Kecskemét": 15,
+        "Veszprém": 3
+      }
+    }
+  },
+  {
+    "prompt": "Nyíregyházán 20 plakátot szeretnék.",
+    "expected": {
+      "total_count": 20,
+      "locations": {
+        "Nyíregyháza": 20
+      }
+    }
+  },
+  {
+    "prompt": "26 plakátot kell: 6 a XIII. kerületben és 20 Veszprémben.",
+    "expected": {
+      "total_count": 26,
+      "locations": {
+        "XIII. kerület": 6,
+        "Veszprém": 20
+      }
+    }
+  },
+  {
+    "prompt": "27 hirdetési felületet kell: 4 a XIV. kerületben, 15 Egerben, 2 Kecskeméten és 6 Szombathelyen.",
+    "expected": {
+      "total_count": 27,
+      "locations": {
+        "XIV. kerület": 4,
+        "Eger": 15,
+        "Kecskemét": 2,
+        "Szombathely": 6
+      }
+    }
+  },
+  {
+    "prompt": "43 plakát kell, 8 Szombathelyen, 20 Debrecenben, maradék Nyíregyházán.",
+    "expected": {
+      "total_count": 43,
+      "locations": {
+        "Szombathely": 8,
+        "Debrecen": 20,
+        "Nyíregyháza": "remaining"
+      }
+    }
+  },
+  {
+    "prompt": "18 plakátot kell: 6 Győrben, 5 Egerben, 2 Nyíregyházán és 5 a III. kerületben.",
+    "expected": {
+      "total_count": 18,
+      "locations": {
+        "Győr": 6,
+        "Eger": 5,
+        "Nyíregyháza": 2,
+        "III. kerület": 5
+      }
+    }
+  },
+  {
+    "prompt": "15 Kecskeméten, 20 Debrecenben és 4 a XIV. kerületben szeretnék, összesen 39 plakát.",
+    "expected": {
+      "total_count": 39,
+      "locations": {
+        "Kecskemét": 15,
+        "Debrecen": 20,
+        "XIV. kerület": 4
+      }
+    }
+  },
+  {
+    "prompt": "10 plakátos kampány diákok célcsoportnak, lakásfelújítás reklámhoz: 10 a XI. kerületben.",
+    "expected": {
+      "total_count": 10,
+      "locations": {
+        "XI. kerület": 10
+      },
+      "target_audience": "diákok",
+      "campaign_theme": "lakásfelújítás"
+    }
+  },
+  {
+    "prompt": "Kérek 5 táblát Székesfehérváron.",
+    "expected": {
+      "total_count": 5,
+      "locations": {
+        "Székesfehérvár": 5
+      }
+    }
+  },
+  {
+    "prompt": "10 plakátos kampányt tervezek: 2 Székesfehérváron, 5 Győrben, 3 Egerben.",
+    "expected": {
+      "total_count": 10,
+      "locations": {
+        "Székesfehérvár": 2,
+        "Győr": 5,
+        "Eger": 3
+      }
+    }
+  },
+  {
+    "prompt": "12 óriásplakátot kellene Székesfehérváron.",
+    "expected": {
+      "total_count": 12,
+      "locations": {
+        "Székesfehérvár": 12
+      }
+    }
+  },
+  {
+    "prompt": "25 hirdetési felületet kell: 15 a IX. kerületben és 10 Békéscsabán.",
+    "expected": {
+      "total_count": 25,
+      "locations": {
+        "IX. kerület": 15,
+        "Békéscsaba": 10
+      }
+    }
+  },
+  {
+    "prompt": "A ii. kerületben 15 óriásplakátot szeretnék.",
+    "expected": {
+      "total_count": 15,
+      "locations": {
+        "II. kerület": 15
+      }
+    }
+  },
+  {
+    "prompt": "5 plakátos kampányt tervezek: 3 Egerben, 2 a XIV. kerületben.",
+    "expected": {
+      "total_count": 5,
+      "locations": {
+        "Eger": 3,
+        "XIV. kerület": 2
+      }
+    }
+  },
+  {
+    "prompt": "23 plakát kell, 8 Székesfehérváron, a többi Békéscsabán.",
+    "expected": {
+      "total_count": 23,
+      "locations": {
+        "Székesfehérvár": 8,
+        "Békéscsaba": "remaining"
+      }
+    }
+  },
+  {
+    "prompt": "12 óriásplakátot kellene Nyíregyházán.",
+    "expected": {
+      "total_count": 12,
+      "locations": {
+        "Nyíregyháza": 12
+      }
+    }
+  },
+  {
+    "prompt": "25 plakát kell, 20 a XIII. kerületben, maradék a III. kerületben.",
+    "expected": {
+      "total_count": 25,
+      "locations": {
+        "XIII. kerület": 20,
+        "III. kerület": "remaining"
+      }
+    }
+  },
+  {
+    "prompt": "5 Debrecenben, 4 a XIII. kerületben és 10 a III. kerületben szeretnék, összesen 19 plakát.",
+    "expected": {
+      "total_count": 19,
+      "locations": {
+        "Debrecen": 5,
+        "XIII. kerület": 4,
+        "III. kerület": 10
+      }
+    }
+  }
+]
